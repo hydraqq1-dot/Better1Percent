@@ -1,0 +1,24 @@
+{
+  "siteTitle": "Better 1%",
+  "logoPath": "assets/better_1_percent_logo.png",
+  "socialLinks": {
+    "youtube": "https://www.youtube.com/",
+    "tiktok": "https://www.tiktok.com/"
+  },
+  "interactiveApps": [
+    {
+      "badge": "Web Course App",
+      "title": "Better 1% Business English Academy",
+      "description": "24 CEFR-aligned lessons (B1–C2), a 99-entry Reference Vault, and 142 quiz questions for workplace English.",
+      "buttonLabel": "Open Academy",
+      "url": "https://pages.dev/"
+    },
+    {
+      "badge": "Interactive Quiz Studio",
+      "title": "A–Z Phrasal Verbs Quiz Studio",
+      "description": "104 phrasal verbs with illustrated photo cards, audio pronunciation, and timed practice quizzes.",
+      "buttonLabel": "Start Quiz",
+      "url": "https://pages.dev/"
+    }
+  ]
+}

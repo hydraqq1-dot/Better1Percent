@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Better 1% — Bilingual English &amp; Myanmar Learning Hub</title>
+  <meta name="description" content="Daily bilingual English and Myanmar lessons: Speaking, Vocabulary, Grammar, Listening, Reading, Writing, and Weekend Quizzes by Better 1%." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Myanmar:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" id="brandHomeLink" aria-label="Better 1% Home">
+        <div class="brand-mark" id="brandLogoContainer">
+          <span class="brand-badge">B1%</span>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name" id="siteTitle">Better 1%</span>
+          <span class="brand-tagline">Sharing is Caring · English &amp; Myanmar</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <button class="nav-link active" data-view="home">Home</button>
+        <button class="nav-link" data-view="categories">Categories</button>
+        <button class="nav-link" data-view="apps">Interactive Apps</button>
+        <button class="nav-link" data-view="schedule">Weekly Schedule</button>
+      </nav>
+
+      <div class="header-actions">
+        <a id="headerYoutube" class="social-pill" href="https://youtube.com" target="_blank" rel="noopener noreferrer">YouTube</a>
+        <a id="headerTiktok" class="social-pill social-pill-dark" href="https://tiktok.com" target="_blank" rel="noopener noreferrer">TikTok</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero / Home Banner -->
+    <section class="hero" id="heroSection">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Daily Bilingual English Lessons</span>
+          <h1 id="heroHeadline">Learn 1% Better English Every Day</h1>
+          <p class="hero-subtitle" id="heroSubtitle">
+            Short, practical English–Myanmar lessons built for everyday speaking, listening, grammar, reading, writing, and weekend quizzes.
+          </p>
+          <p class="hero-mm">နေ့စဉ် အင်္ဂလိပ်စာ လေ့ကျင့်ခန်းများကို မြန်မာဘာသာ ရှင်းလင်းချက်ဖြင့် တစ်နေ့ ၁% တိုးတက်အောင် လေ့လာပါ။</p>
+          <div class="hero-buttons">
+            <button class="btn btn-primary" id="browseLessonsBtn">Browse All Lessons</button>
+            <button class="btn btn-secondary" id="openAppsBtn">Open Quiz Apps</button>
+          </div>
+          <div class="hero-stats" id="heroStats">
+            <div class="stat-item">
+              <strong id="statLessons">0</strong>
+              <span>Lessons</span>
+            </div>
+            <div class="stat-item">
+              <strong>7</strong>
+              <span>Categories</span>
+            </div>
+            <div class="stat-item">
+              <strong>Daily</strong>
+              <span>6:30–7:00 PM MMT</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-featured" id="featuredLessonCard">
+          <!-- Populated dynamically from data -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Category Filter & Search Bar -->
+    <section class="lessons-section" id="lessonsSection">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Lesson Library</span>
+            <h2 id="libraryHeading">Explore by Category</h2>
+          </div>
+          <div class="search-box">
+            <input type="search" id="searchInput" placeholder="Search English phrases or Myanmar meanings..." aria-label="Search lessons" />
+          </div>
+        </div>
+
+        <div class="category-chips" id="categoryChips" role="tablist" aria-label="Lesson categories">
+          <!-- Populated dynamically -->
+        </div>
+
+        <div class="lessons-grid" id="lessonsGrid">
+          <!-- Populated dynamically -->
+        </div>
+
+        <div class="empty-state hidden" id="emptyState">
+          <p>No lessons match your search yet. Try another keyword or category.</p>
+          <button class="btn btn-secondary" id="resetFilterBtn">Reset Filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Apps Hub -->
+    <section class="apps-section" id="appsSection">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Practice &amp; Mastery</span>
+            <h2>Interactive Web Apps</h2>
+          </div>
+        </div>
+        <div class="apps-grid" id="appsGrid">
+          <!-- Populated dynamically from data/site.json -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 7-Day Weekly Schedule -->
+    <section class="schedule-section" id="scheduleSection">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Consistency System</span>
+            <h2>7-Day Weekly Lesson Schedule</h2>
+          </div>
+        </div>
+        <div class="schedule-grid" id="scheduleGrid">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong class="footer-brand">Better 1%</strong>
+        <p class="footer-note">Bilingual English &amp; Myanmar Learning Hub · Updated daily via GitHub + Cloudflare Pages</p>
+      </div>
+      <div class="footer-links">
+        <a id="footerYoutube" href="https://youtube.com" target="_blank" rel="noopener noreferrer">YouTube</a>
+        <a id="footerTiktok" href="https://tiktok.com" target="_blank" rel="noopener noreferrer">TikTok</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lesson Detail Modal -->
+  <div class="modal-backdrop hidden" id="lessonModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button class="modal-close" id="modalCloseBtn" aria-label="Close lesson">&times;</button>
+      <div id="modalBody">
+        <!-- Populated dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

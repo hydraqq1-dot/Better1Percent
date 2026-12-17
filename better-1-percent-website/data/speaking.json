@@ -1,0 +1,32 @@
+[
+  {
+    "id": "spk-2026-12-17",
+    "date": "2026-12-17",
+    "title": "Polite Phrases to Delay a Deadline",
+    "summary_mm": "နောက်ဆုံးအပ်ရမည့်ရက်ကို ယဉ်ကျေးပြီး ပရော်ဖက်ရှင်နယ်ကျကျ ရွှေ့ဆိုင်းခွင့်တောင်းနည်း။",
+    "image": "",
+    "youtubeUrl": "",
+    "tiktokUrl": "",
+    "phrases": [
+      {
+        "en": "Could we push the deadline back slightly?",
+        "mm": "နောက်ဆုံးအပ်ရမည့်ရက်ကို နည်းနည်းလောက် နောက်ဆုတ်ပေးလို့ ရမလား။",
+        "example": "Could we push the deadline back slightly so we can double-check the figures?"
+      },
+      {
+        "en": "I'll keep you posted on the progress.",
+        "mm": "တိုးတက်မှုအခြေအနေကို ဆက်ပြီး အကြောင်းကြားပေးနေပါမယ်။",
+        "example": "I'll keep you posted on the progress before Friday noon."
+      }
+    ],
+    "quiz": {
+      "question": "Which phrase politely asks to move a due date later?",
+      "options": [
+        "Could we push the deadline back slightly?",
+        "Stop giving me work today.",
+        "I forgot the deadline completely."
+      ],
+      "answerIndex": 0
+    }
+  }
+]

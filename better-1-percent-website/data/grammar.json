@@ -1,0 +1,32 @@
+[
+  {
+    "id": "grm-2026-12-15",
+    "date": "2026-12-15",
+    "title": "Look Forward To + V-ing vs. Base Verb",
+    "summary_mm": "အီးမေးလ်အဆုံးသတ်တွင် အမှားအများဆုံး သဒ္ဒါပုံစံ ရှင်းလင်းချက်။",
+    "image": "",
+    "youtubeUrl": "",
+    "tiktokUrl": "",
+    "phrases": [
+      {
+        "en": "I look forward to hearing from you.",
+        "mm": "သင့်ထံမှ ပြန်စာကို မျှော်လင့်နေပါတယ်။ (to နောက်တွင် V-ing လိုက်ရမည်)",
+        "example": "Correct: I look forward to meeting you next week."
+      },
+      {
+        "en": "Common Mistake: I look forward to hear from you.",
+        "mm": "မှားယွင်းသော အသုံးအနှုန်း (hear အစား hearing ကိုသာ သုံးပါ)",
+        "example": "Tip: Here, 'to' is a preposition, not an infinitive marker."
+      }
+    ],
+    "quiz": {
+      "question": "Choose the grammatically correct sentence:",
+      "options": [
+        "I look forward to see you.",
+        "I look forward to seeing you.",
+        "I look forward seeing you."
+      ],
+      "answerIndex": 1
+    }
+  }
+]

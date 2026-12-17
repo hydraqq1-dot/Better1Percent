@@ -1,0 +1,27 @@
+[
+  {
+    "id": "qz-2026-12-12",
+    "date": "2026-12-12",
+    "title": "Weekend Review Quiz: Workplace Basics",
+    "summary_mm": "တစ်ပတ်အတွင်း လေ့လာခဲ့သော အသုံးအနှုန်းများကို ပြန်လည်စစ်ဆေးပါ။",
+    "image": "",
+    "youtubeUrl": "",
+    "tiktokUrl": "",
+    "phrases": [
+      {
+        "en": "Self-check tip",
+        "mm": "အဖြေမှန်ကို နှိပ်ပြီးနောက် Listen ခလုတ်ဖြင့် အသံထွက်ကိုပါ လိုက်ရွတ်လေ့ကျင့်ပါ။",
+        "example": "Daily 5-minute repetition builds confidence fast."
+      }
+    ],
+    "quiz": {
+      "question": "Which phrase means 'everyone understands and agrees'?",
+      "options": [
+        "On the same page",
+        "Push back",
+        "Call it a day"
+      ],
+      "answerIndex": 0
+    }
+  }
+]
