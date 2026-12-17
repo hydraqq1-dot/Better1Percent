@@ -469,10 +469,11 @@ function openLessonModal(lesson) {
     ${quizHtml}
     ${embedUrl ? `<h3 class="modal-section-title">Watch the Video Lesson</h3><div class="video-embed"><iframe src="${embedUrl}" title="${escapeHtml(lesson.title)}" allowfullscreen loading="lazy"></iframe></div>` : ""}
     ${
-      lesson.youtubeUrl || lesson.tiktokUrl
+      lesson.youtubeUrl || lesson.tiktokUrl || lesson.driveUrl
         ? `<div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:20px;">
-             ${lesson.youtubeUrl ? `<a class="btn btn-primary" href="${escapeHtml(lesson.youtubeUrl)}" target="_blank" rel="noopener noreferrer">Open on YouTube</a>` : ""}
-             ${lesson.tiktokUrl ? `<a class="btn btn-glass" href="${escapeHtml(lesson.tiktokUrl)}" target="_blank" rel="noopener noreferrer">Open on TikTok</a>` : ""}
+             ${lesson.driveUrl ? `<a class="btn btn-primary" href="${escapeHtml(lesson.driveUrl)}" target="_blank" rel="noopener noreferrer">Open Drive Folder</a>` : ""}
+             ${lesson.youtubeUrl ? `<a class="btn btn-glass" href="${escapeHtml(lesson.youtubeUrl)}" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>` : ""}
+             ${lesson.tiktokUrl ? `<a class="btn btn-glass" href="${escapeHtml(lesson.tiktokUrl)}" target="_blank" rel="noopener noreferrer">Watch on TikTok</a>` : ""}
            </div>`
         : ""
     }
