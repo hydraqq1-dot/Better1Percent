@@ -1,0 +1,89 @@
+[
+  {
+    "id": "qz-2026-w51-sat",
+    "date": "2026-12-19",
+    "title": "Weekend Quiz (2026-W51 · Saturday Review)",
+    "summary_mm": "ဒီဇင်ဘာလ ၁၄–၁၅ ရက်နေ့မှ B1 Short Phrases နှင့် Phrasal Verbs A–M သင်ခန်းစာများ ပြန်လည်စစ်ဆေးမှု။",
+    "driveUrl": "https://drive.google.com/drive/folders/1lvEFGeRtIshAw_s3bOClSt2UsVtGL1_4",
+    "phrases": [
+      {
+        "en": "Q1: My car ___ on the way to work today.",
+        "mm": "အဖြေ: broke down (စက်ပျက်သွားသည်)",
+        "example": "Source: 2026-12-15 Phrasal Verbs A–M (Part 1)"
+      },
+      {
+        "en": "Q2: Please ___ this form before the meeting.",
+        "mm": "အဖြေ: fill in (ဖောင်ဖြည့်သည်)",
+        "example": "Source: 2026-12-15 Phrasal Verbs A–M (Part 1)"
+      },
+      {
+        "en": "Q3: What does 'Back to square one' mean?",
+        "mm": "အဖြေ: အစကနေ ပြန်စရပြန်ပြီ",
+        "example": "Source: 2026-12-14 | 50 Useful B1 Short Phrases"
+      }
+    ],
+    "quiz": {
+      "question": "What does 'Back to square one' mean in Burmese?",
+      "options": [
+        "အစကနေ ပြန်စရပြန်ပြီ",
+        "အတိုချုံး ပြောရရင်တော့",
+        "သတ်မှတ်ချိန်ထက် စောပြီးတော့",
+        "ငါ့အကြိုက် မဟုတ်ဘူး"
+      ],
+      "answerIndex": 0,
+      "explanation": "'Back to square one' means having to start over from the beginning."
+    }
+  },
+  {
+    "id": "qz-2026-w51-sun",
+    "date": "2026-12-20",
+    "title": "Weekend Quiz (2026-W51 · Sunday Listening)",
+    "summary_mm": "၂၀၂၆ ဒီဇင်ဘာ ၁၇ ရက်နေ့ Listening Lab (Cozy Winter Coffee Run) နားထောင်မှု စစ်ဆေးချက်။",
+    "driveUrl": "https://drive.google.com/drive/folders/1lvEFGeRtIshAw_s3bOClSt2UsVtGL1_4",
+    "phrases": [
+      {
+        "en": "Who is paying for the drinks today?",
+        "mm": "အဖြေ: B) Leo (My treat today!)",
+        "example": "Source: 2026-12-17 Cozy Winter Coffee Run"
+      }
+    ],
+    "quiz": {
+      "question": "Who is paying for the drinks today?",
+      "options": [
+        "Maya",
+        "Leo (My treat today!)",
+        "Split the bill"
+      ],
+      "answerIndex": 1,
+      "explanation": "Leo offers to pay for both drinks ('My treat today!')."
+    }
+  },
+  {
+    "id": "qz-2026-w50",
+    "date": "2026-12-14",
+    "title": "Weekend Quiz (2026-W50 · Office & Modal Verbs)",
+    "summary_mm": "၂၀၂၆ ဒီဇင်ဘာ ၁၃ ရက်နေ့ Modal & Grammar Comparisons နှင့် Office English သင်ခန်းစာ ပြန်လည်စစ်ဆေးမှု။",
+    "driveUrl": "https://drive.google.com/drive/folders/1lvEFGeRtIshAw_s3bOClSt2UsVtGL1_4",
+    "phrases": [
+      {
+        "en": "You ___ smoke here. (must not / don't have to)",
+        "mm": "အဖြေ: must not (တားမြစ်ချက်)",
+        "example": "Source: 2026-12-13 Modal & Grammar Comparisons"
+      },
+      {
+        "en": "Translate: ဒီနေ့ အလုပ်ပြီးပြီ နားတော့မယ်",
+        "mm": "အဖြေ: I'm calling it a day.",
+        "example": "Source: 2026-12-13 Office English Daily Phrases"
+      }
+    ],
+    "quiz": {
+      "question": "Which phrase means 'Let us discuss this later'?",
+      "options": [
+        "circle back",
+        "call it a day"
+      ],
+      "answerIndex": 0,
+      "explanation": "'Circle back' is used in offices to mean returning to a topic later."
+    }
+  }
+]

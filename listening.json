@@ -1,0 +1,36 @@
+[
+  {
+    "id": "lst-2026-12-17",
+    "date": "2026-12-17",
+    "title": "LISTENING LAB: Cozy Winter Coffee Run",
+    "summary_mm": "Maya နှင့် Leo တို့၏ ဆောင်းတွင်း ကော်ဖီဆိုင် စကားဝိုင်း — 2-speed အသံဖိုင်နှင့် ၅ မျက်နှာ Listening Lab ဆလိုက်များ။",
+    "driveUrl": "https://drive.google.com/drive/folders/145_OVdv5F5HwoMnEXsUIZHDyVaePEWtF",
+    "phrases": [
+      {
+        "en": "Grab a warm drink",
+        "mm": "သောက်စရာ အနွေးလေး တစ်ခုခု ဝယ်သောက်မယ်",
+        "example": "Want to grab a warm drink before the meeting?"
+      },
+      {
+        "en": "What are you in the mood for?",
+        "mm": "အခု ဘာစားချင်/သောက်ချင်စိတ် ရှိလဲ။",
+        "example": "What are you in the mood for today — coffee or hot chocolate?"
+      },
+      {
+        "en": "Split a pastry",
+        "mm": "မုန့်တစ်ခုကို တစ်ယောက်တစ်ဝက် မျှစားမယ်",
+        "example": "Let's split a pastry with our lattes."
+      }
+    ],
+    "quiz": {
+      "question": "Who is paying for the drinks today?",
+      "options": [
+        "Maya",
+        "Leo (My treat today!)",
+        "Split the bill"
+      ],
+      "answerIndex": 1,
+      "explanation": "Leo says 'My treat today!' which means he is paying for the drinks."
+    }
+  }
+]

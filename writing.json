@@ -1,0 +1,18 @@
+[
+  {
+    "id": "wrt-2026-12-13",
+    "date": "2026-12-13",
+    "title": "Writing Fix: Make Short Emails Sound Natural",
+    "summary_mm": "တိုက်ရိုက်ဘာသာပြန်ထားသည့် စာကြောင်းများကို ပိုမိုသဘာဝကျပြီး ယဉ်ကျေးအောင် ပြင်ဆင်နည်း။",
+    "image": "",
+    "youtubeUrl": "",
+    "tiktokUrl": "",
+    "phrases": [
+      {
+        "en": "Instead of: 'Give me the file.'",
+        "mm": "အစားထိုးသုံးရန်: Could you please share the file when you have a moment?",
+        "example": "Adding 'Could you please' softens direct requests."
+      }
+    ]
+  }
+]
